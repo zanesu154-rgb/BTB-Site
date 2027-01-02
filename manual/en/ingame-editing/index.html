@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en" data-locale="en_US">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Editing in the game · BTB Manual</title>
+<meta name="description" content="Change quests while you play. Changes work at once, and you can take them back to the website. This is handy for tuning counts and rewards during a test.">
+<meta property="og:title" content="Editing in the game · BTB Manual">
+<meta property="og:description" content="Change quests while you play. Changes work at once, and you can take them back to the website. This is handy for tuning counts and rewards during a test.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://beatthebedrock.com/manual/en/ingame-editing/">
+<link rel="canonical" href="https://beatthebedrock.com/manual/en/ingame-editing/">
+<link rel="alternate" hreflang="zh-CN" href="https://beatthebedrock.com/manual/zh/ingame-editing/">
+<link rel="alternate" hreflang="en" href="https://beatthebedrock.com/manual/en/ingame-editing/">
+<link rel="icon" href="/favicon.svg">
+<script>try{var t=JSON.parse(localStorage.getItem("btb.editorTheme")||"{}").theme}catch(e){}document.documentElement.dataset.theme=t==="light"||t==="dark"?t:matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"</script>
+<link rel="stylesheet" href="/assets/manual-Bfknm-ud.css">
+<script type="module" src="/assets/manual-DsBzW2An.js"></script>
+</head>
+<body data-page="ingame-editing" data-base="/">
+<a class="skip" href="#content">Skip to content</a>
+<header><a class="brand" href="../"><img src="/favicon.svg" width="22" height="22" alt="">BTB Manual</a>
+<div class="search" role="search" hidden><input type="search" aria-label="Search the manual" placeholder="Search the manual" autocomplete="off"><div class="results" role="region" aria-label="Search results" hidden></div></div>
+<nav class="languages"><a href="../../zh/ingame-editing/" lang="zh-CN">中文</a><a href="../../en/ingame-editing/" lang="en" aria-current="true">English</a></nav>
+<a class="editor" href="/">Open the editor</a></header>
+<div class="page">
+<nav class="contents" aria-label="Contents"><p>Getting started</p><ul><li><a href="../first-book/">Make your first quest book</a></li><li><a href="../install/">Put it in the game</a></li><li><a href="../phone/">Edit on a phone</a></li></ul><p>Quests</p><ul><li><a href="../quest-map/">The quest map and chapters</a></li><li><a href="../unlocking/">Prerequisites and unlocking</a></li><li><a href="../conditions/">Conditions</a></li><li><a href="../condition-options/">More options for conditions</a></li><li><a href="../rewards/">Rewards</a></li><li><a href="../details/">Quest details</a></li></ul><p>Looks</p><ul><li><a href="../skins/">Skins and layout</a></li><li><a href="../backgrounds-and-sounds/">Backgrounds, sounds and toasts</a></li><li><a href="../book-item/">Quest Book item and pack icon</a></li></ul><p>Add-ons</p><ul><li><a href="../addons/">Importing add-ons</a></li><li><a href="../utilitycraft/">UtilityCraft</a></li></ul><p>More features</p><ul><li><a href="../bounties/">Bounty boards</a></li><li><a href="../guides/">Guides</a></li><li><a href="../ingame-editing/" aria-current="page">Editing in the game</a></li></ul><p>Publish and maintain</p><ul><li><a href="../backups/">Backups and updates</a></li><li><a href="../translations/">Languages and translation</a></li><li><a href="../community/">Community</a></li><li><a href="../commands/">Admin commands</a></li><li><a href="../faq/">Questions and problems</a></li></ul></nav>
+<main id="content"><p class="untranslated" hidden></p>
+<details class="contents-small"><summary>Contents</summary><p>Getting started</p><ul><li><a href="../first-book/">Make your first quest book</a></li><li><a href="../install/">Put it in the game</a></li><li><a href="../phone/">Edit on a phone</a></li></ul><p>Quests</p><ul><li><a href="../quest-map/">The quest map and chapters</a></li><li><a href="../unlocking/">Prerequisites and unlocking</a></li><li><a href="../conditions/">Conditions</a></li><li><a href="../condition-options/">More options for conditions</a></li><li><a href="../rewards/">Rewards</a></li><li><a href="../details/">Quest details</a></li></ul><p>Looks</p><ul><li><a href="../skins/">Skins and layout</a></li><li><a href="../backgrounds-and-sounds/">Backgrounds, sounds and toasts</a></li><li><a href="../book-item/">Quest Book item and pack icon</a></li></ul><p>Add-ons</p><ul><li><a href="../addons/">Importing add-ons</a></li><li><a href="../utilitycraft/">UtilityCraft</a></li></ul><p>More features</p><ul><li><a href="../bounties/">Bounty boards</a></li><li><a href="../guides/">Guides</a></li><li><a href="../ingame-editing/" aria-current="page">Editing in the game</a></li></ul><p>Publish and maintain</p><ul><li><a href="../backups/">Backups and updates</a></li><li><a href="../translations/">Languages and translation</a></li><li><a href="../community/">Community</a></li><li><a href="../commands/">Admin commands</a></li><li><a href="../faq/">Questions and problems</a></li></ul></details>
+<article><h1>Editing in the game</h1>
+<p>Change quests while you play. Changes work at once, and you can take them back to the website. This is handy for tuning counts and rewards during a test.</p>
+<p>You need Minecraft 26.50 or newer. No experiments are needed.</p>
+<h2 id="turn-it-on">Turn it on</h2>
+<ol>
+<li>Turn on <strong>In-game editing</strong> in the export window, export, and update the quest pack in your world.</li>
+<li>Open a quest in the game and press <strong>Edit</strong>. Only operators see this button.</li>
+</ol>
+<p>You can also type <code>/tzgq:edit</code> to return to the quest you edited last.</p>
+<blockquote>
+<p>This is made for your own tests. Turn it off and export again before you publish, so players do not need 26.50.</p>
+</blockquote>
+<h2 id="what-you-can-change">What you can change</h2>
+<ul>
+<li>The name and description of a quest.</li>
+<li>Conditions: collect, kill, break blocks, place blocks, interact with mobs, and check by hand.</li>
+<li>Rewards: items and experience.</li>
+<li>Prerequisites, and whether a quest is optional, repeatable or claims its rewards by itself.</li>
+</ul>
+<p>Other kinds of conditions and rewards stay as they are. Change those on the website, along with new quests, positions and connections.</p>
+<p>There are three ways to choose an item, block or mob: from your inventory, by name, or by pointing at it in the world. Sneak to cancel pointing.</p>
+<h2 id="after-saving">After saving</h2>
+<ul>
+<li>Press <strong>Save</strong> and all players have the new quest at once.</li>
+<li>Players who completed it stay complete. Rewards are not given again.</li>
+<li>Players who did not finish keep their count. If you lower the number, those who already have enough complete it at once.</li>
+<li><strong>Go back to the add-on's version</strong> drops the changes to this quest.</li>
+</ul>
+<h2 id="take-it-back-to-the-website">Take it back to the website</h2>
+<p>Press <strong>Back to the editor</strong> in the edit window and choose a way for your device:</p>
+<table>
+<thead>
+<tr>
+<th>Device</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Computer</td>
+<td>Leave the world and press Export World in its settings. You get an <code>.mcworld</code> file</td>
+</tr>
+<tr>
+<td>Phone</td>
+<td>Press <strong>Show QR codes</strong> and use the quest book once more. Take a screenshot of every code</td>
+</tr>
+</tbody>
+</table>
+<p>Then on the website:</p>
+<ol>
+<li>Open the same project and press <strong>Import in-game changes</strong> in the ☰ menu.</li>
+<li>Choose the world file, or all screenshots at once. Do not crop them.</li>
+<li>Look at what changed, uncheck what you do not want, and merge.</li>
+</ol>
+<p><img src="../../images/en_US/game-edits.png" alt="Importing in-game changes" width="768" height="525" loading="lazy" class="window"></p>
+<p>Files and screenshots are only read in your browser and are not uploaded. You can undo the merge.</p>
+<p>Positions and connections are not affected. Changed texts are written in one language only, so other translations may need an update.</p>
+<h2 id="after-you-install-the-new-pack">After you install the new pack</h2>
+<p>Export again after merging and update the world. Changes that are already in the new pack are cleared by themselves.</p>
+<p>If some are left, an operator is asked the next time the edit window opens:</p>
+<ul>
+<li><strong>Use the new pack for everything</strong>: choose this if the changes were merged on the website.</li>
+<li><strong>Keep the changes made in the game</strong>: choose this if they were not.</li>
+</ul>
+</article>
+<nav class="steps"><a rel="prev" href="../guides/"><small>Previous</small>Guides</a><a rel="next" href="../backups/"><small>Next</small>Backups and updates</a></nav>
+<p class="feedback">Is something wrong or unclear here? <a href="https://github.com/zanesu154-rgb/FTB-Bedrock-Inspired/issues/new?title=BTB%20Manual%3A%20Editing%20in%20the%20game" target="_blank" rel="noopener">Report on GitHub</a> · <a href="https://discord.gg/dN8xkz7Quu" target="_blank" rel="noopener">Ask on Discord</a></p></main>
+<aside><p>On this page</p><ul><li><a href="#turn-it-on">Turn it on</a></li><li><a href="#what-you-can-change">What you can change</a></li><li><a href="#after-saving">After saving</a></li><li><a href="#take-it-back-to-the-website">Take it back to the website</a></li><li><a href="#after-you-install-the-new-pack">After you install the new pack</a></li></ul></aside>
+</div>
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en" data-locale="en_US">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prerequisites and unlocking · BTB Manual</title>
+<meta name="description" content="Decide when players can see a quest, when they can do it and what happens afterwards.">
+<meta property="og:title" content="Prerequisites and unlocking · BTB Manual">
+<meta property="og:description" content="Decide when players can see a quest, when they can do it and what happens afterwards.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://beatthebedrock.com/manual/en/unlocking/">
+<link rel="canonical" href="https://beatthebedrock.com/manual/en/unlocking/">
+<link rel="alternate" hreflang="zh-CN" href="https://beatthebedrock.com/manual/zh/unlocking/">
+<link rel="alternate" hreflang="en" href="https://beatthebedrock.com/manual/en/unlocking/">
+<link rel="icon" href="/favicon.svg">
+<script>try{var t=JSON.parse(localStorage.getItem("btb.editorTheme")||"{}").theme}catch(e){}document.documentElement.dataset.theme=t==="light"||t==="dark"?t:matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"</script>
+<link rel="stylesheet" href="/assets/manual-Bfknm-ud.css">
+<script type="module" src="/assets/manual-DsBzW2An.js"></script>
+</head>
+<body data-page="unlocking" data-base="/">
+<a class="skip" href="#content">Skip to content</a>
+<header><a class="brand" href="../"><img src="/favicon.svg" width="22" height="22" alt="">BTB Manual</a>
+<div class="search" role="search" hidden><input type="search" aria-label="Search the manual" placeholder="Search the manual" autocomplete="off"><div class="results" role="region" aria-label="Search results" hidden></div></div>
+<nav class="languages"><a href="../../zh/unlocking/" lang="zh-CN">中文</a><a href="../../en/unlocking/" lang="en" aria-current="true">English</a></nav>
+<a class="editor" href="/">Open the editor</a></header>
+<div class="page">
+<nav class="contents" aria-label="Contents"><p>Getting started</p><ul><li><a href="../first-book/">Make your first quest book</a></li><li><a href="../install/">Put it in the game</a></li><li><a href="../phone/">Edit on a phone</a></li></ul><p>Quests</p><ul><li><a href="../quest-map/">The quest map and chapters</a></li><li><a href="../unlocking/" aria-current="page">Prerequisites and unlocking</a></li><li><a href="../conditions/">Conditions</a></li><li><a href="../condition-options/">More options for conditions</a></li><li><a href="../rewards/">Rewards</a></li><li><a href="../details/">Quest details</a></li></ul><p>Looks</p><ul><li><a href="../skins/">Skins and layout</a></li><li><a href="../backgrounds-and-sounds/">Backgrounds, sounds and toasts</a></li><li><a href="../book-item/">Quest Book item and pack icon</a></li></ul><p>Add-ons</p><ul><li><a href="../addons/">Importing add-ons</a></li><li><a href="../utilitycraft/">UtilityCraft</a></li></ul><p>More features</p><ul><li><a href="../bounties/">Bounty boards</a></li><li><a href="../guides/">Guides</a></li><li><a href="../ingame-editing/">Editing in the game</a></li></ul><p>Publish and maintain</p><ul><li><a href="../backups/">Backups and updates</a></li><li><a href="../translations/">Languages and translation</a></li><li><a href="../community/">Community</a></li><li><a href="../commands/">Admin commands</a></li><li><a href="../faq/">Questions and problems</a></li></ul></nav>
+<main id="content"><p class="untranslated" hidden></p>
+<details class="contents-small"><summary>Contents</summary><p>Getting started</p><ul><li><a href="../first-book/">Make your first quest book</a></li><li><a href="../install/">Put it in the game</a></li><li><a href="../phone/">Edit on a phone</a></li></ul><p>Quests</p><ul><li><a href="../quest-map/">The quest map and chapters</a></li><li><a href="../unlocking/" aria-current="page">Prerequisites and unlocking</a></li><li><a href="../conditions/">Conditions</a></li><li><a href="../condition-options/">More options for conditions</a></li><li><a href="../rewards/">Rewards</a></li><li><a href="../details/">Quest details</a></li></ul><p>Looks</p><ul><li><a href="../skins/">Skins and layout</a></li><li><a href="../backgrounds-and-sounds/">Backgrounds, sounds and toasts</a></li><li><a href="../book-item/">Quest Book item and pack icon</a></li></ul><p>Add-ons</p><ul><li><a href="../addons/">Importing add-ons</a></li><li><a href="../utilitycraft/">UtilityCraft</a></li></ul><p>More features</p><ul><li><a href="../bounties/">Bounty boards</a></li><li><a href="../guides/">Guides</a></li><li><a href="../ingame-editing/">Editing in the game</a></li></ul><p>Publish and maintain</p><ul><li><a href="../backups/">Backups and updates</a></li><li><a href="../translations/">Languages and translation</a></li><li><a href="../community/">Community</a></li><li><a href="../commands/">Admin commands</a></li><li><a href="../faq/">Questions and problems</a></li></ul></details>
+<article><h1>Prerequisites and unlocking</h1>
+<p>Decide when players can see a quest, when they can do it and what happens afterwards.</p>
+<h2 id="prerequisites">Prerequisites</h2>
+<p>The quest at the start of a connection is a prerequisite. By default, players must complete all of them before the next quest unlocks.</p>
+<p>Select a quest and open <strong>Dependencies</strong> on the right to change the rule:</p>
+<p><img src="../../images/en_US/dependencies.png" alt="The settings for prerequisites" width="482" height="500" loading="lazy" class="window"></p>
+<ul>
+<li><strong>All</strong>: every prerequisite must be completed.</li>
+<li><strong>Any</strong>: one of them is enough.</li>
+<li><strong>Complete N prerequisites</strong>: for example 3 out of 5.</li>
+</ul>
+<p>Use the search box under <strong>Prerequisite quests</strong> to add quests from other pages and chapters. They are not on the same page, so there is no line on the canvas, but the rule works all the same.</p>
+<h2 id="what-if-players-are-early">What if players are early</h2>
+<p><strong>By default, a locked quest also counts progress and completes as soon as its conditions are met.</strong> If a player already has a diamond, &quot;Collect a diamond&quot; completes early, and the quests after it open.</p>
+<p>If you do not want this, change <strong>Progress while locked</strong>:</p>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Complete immediately</td>
+<td>The default. Locked quests can be completed and claimed</td>
+</tr>
+<tr>
+<td>Remember, complete on unlock</td>
+<td>Progress is counted, and the quest completes when it unlocks</td>
+</tr>
+<tr>
+<td>Count only after unlock</td>
+<td>Nothing done before unlocking counts</td>
+</tr>
+</tbody>
+</table>
+<p>You can set it for a campaign, a chapter or a single quest. The more specific one wins. Story quests usually want one of the last two.</p>
+<p>Handing in items and <strong>Manual check</strong> always have to wait until the quest is unlocked.</p>
+<h2 id="what-players-can-see">What players can see</h2>
+<p><strong>Visibility</strong> decides how a quest looks before it unlocks:</p>
+<ul>
+<li><strong>Visible</strong>: players see its icon with a lock and can open the details.</li>
+<li><strong>Secret (question mark)</strong>: only a question mark.</li>
+<li><strong>Hide</strong>: nothing at all, and no connections.</li>
+</ul>
+<p>To show a quest first and unlock it later, make it secret or hidden. Then open <strong>Dependencies</strong> and tick <strong>Required to unlock</strong> and <strong>Required to reveal</strong> separately for each prerequisite.</p>
+<p>There is a setting for a whole page too: with <strong>Page visibility</strong> set to <strong>Look ahead</strong>, players see only two steps beyond what they have completed.</p>
+<h2 id="choose-only-one">Choose only one</h2>
+<p>To let players choose between several paths:</p>
+<ul>
+<li>Right-click a quest and choose <strong>Add either/or branch</strong>. It adds two quests that exclude each other.</li>
+<li>Or select several quests you already have, right-click and choose <strong>Allow only one of these</strong>.</li>
+</ul>
+<p>The first one a player completes is the choice. The others close for good, along with quests that only they lead to. Players cannot change their mind.</p>
+<blockquote>
+<p>Give the first quest of each path only the condition <strong>Manual check</strong>, so that players choose on purpose. With a condition like &quot;Collect&quot;, a player who happens to carry the item chooses without knowing.</p>
+</blockquote>
+<h2 id="optional-and-repeatable">Optional and repeatable</h2>
+<ul>
+<li><strong>Optional quest</strong>: the chapter can be completed without it. Good for side quests.</li>
+<li><strong>Repeatable</strong>: after its rewards are claimed, the <strong>Cooldown</strong> starts, and then the quest can be done again. The cooldown runs in real time. Quests after it stay unlocked once it was completed the first time.</li>
+</ul>
+<h2 id="unlocking-a-chapter">Unlocking a chapter</h2>
+<p>Select a chapter and set <strong>Chapter unlock</strong> on the right:</p>
+<ul>
+<li><strong>No requirements</strong>: open from the start.</li>
+<li><strong>Previous chapter</strong>: players must complete all required quests of the chapter before. Optional quests do not count.</li>
+<li><strong>Specific quests</strong>: players must complete the quests you choose.</li>
+</ul>
+<p>With <strong>Hide chapter until unlocked</strong>, players do not see the chapter before it unlocks.</p>
+<h2 id="solo-and-team">Solo and team</h2>
+<p>The <strong>Progress mode</strong> of a campaign is <strong>Solo</strong> by default, so everyone makes their own progress.</p>
+<p>With <strong>Team</strong>, the members of a team share their progress, and each reward is given once per team. An administrator assigns the teams with commands:</p>
+<pre><code>/tzgq:team create &lt;campaign ID&gt; &lt;team name&gt;
+/tzgq:team join &lt;campaign ID&gt; &lt;team ID&gt; &lt;player&gt;
+/tzgq:team remove &lt;campaign ID&gt; none &lt;player&gt;
+</code></pre>
+<p>After you create a team, the game answers with its ID, such as <code>team_1</code>. To find the campaign ID, switch to <strong>Advanced</strong>, select the campaign and open <strong>Technical</strong>.</p>
+<blockquote>
+<p>Do not switch between solo and team after you have exported. Progress in existing worlds could no longer be read.</p>
+</blockquote>
+</article>
+<nav class="steps"><a rel="prev" href="../quest-map/"><small>Previous</small>The quest map and chapters</a><a rel="next" href="../conditions/"><small>Next</small>Conditions</a></nav>
+<p class="feedback">Is something wrong or unclear here? <a href="https://github.com/zanesu154-rgb/FTB-Bedrock-Inspired/issues/new?title=BTB%20Manual%3A%20Prerequisites%20and%20unlocking" target="_blank" rel="noopener">Report on GitHub</a> · <a href="https://discord.gg/dN8xkz7Quu" target="_blank" rel="noopener">Ask on Discord</a></p></main>
+<aside><p>On this page</p><ul><li><a href="#prerequisites">Prerequisites</a></li><li><a href="#what-if-players-are-early">What if players are early</a></li><li><a href="#what-players-can-see">What players can see</a></li><li><a href="#choose-only-one">Choose only one</a></li><li><a href="#optional-and-repeatable">Optional and repeatable</a></li><li><a href="#unlocking-a-chapter">Unlocking a chapter</a></li><li><a href="#solo-and-team">Solo and team</a></li></ul></aside>
+</div>
+</body>
+</html>

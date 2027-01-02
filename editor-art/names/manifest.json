@@ -1,0 +1,55 @@
+{
+  "zh_CN": {
+    "locale": "zh_CN",
+    "origin": "https://github.com/Mojang/bedrock-samples/tree/8f675ac1018d3c170a8cc1027421275c7867ad2b/resource_pack/texts/zh_CN.lang",
+    "sha256": "7edb3e5f4464416288a8f549bd6d38b6f3f903923eb531b74bf28ef531295881",
+    "source": "official",
+    "missing": 244
+  },
+  "en_US": {
+    "locale": "en_US",
+    "origin": "https://github.com/Mojang/bedrock-samples/tree/8f675ac1018d3c170a8cc1027421275c7867ad2b/resource_pack/texts/en_US.lang",
+    "sha256": "ab77a61dcff0722a2d35e970cc0b6ad525bd0abcacc77d0bffe02aff700e4569",
+    "source": "official",
+    "missing": 244
+  },
+  "vi_VN": {
+    "source": "community",
+    "status": "awaiting-permission"
+  },
+  "ja_JP": {
+    "locale": "ja_JP",
+    "origin": "https://github.com/Mojang/bedrock-samples/tree/8f675ac1018d3c170a8cc1027421275c7867ad2b/resource_pack/texts/ja_JP.lang",
+    "sha256": "7f8d31af5d8529c2b917ff48607043a28fe4fe8be2dbd428675dccbad5d5189a",
+    "source": "official",
+    "missing": 244
+  },
+  "ru_RU": {
+    "locale": "ru_RU",
+    "origin": "https://github.com/Mojang/bedrock-samples/tree/8f675ac1018d3c170a8cc1027421275c7867ad2b/resource_pack/texts/ru_RU.lang",
+    "sha256": "9d94c44927cf09b33eec9012b6728342a4567d6d40bff88f6421a99d891a69ae",
+    "source": "official",
+    "missing": 244
+  },
+  "fr_FR": {
+    "locale": "fr_FR",
+    "origin": "https://github.com/Mojang/bedrock-samples/tree/8f675ac1018d3c170a8cc1027421275c7867ad2b/resource_pack/texts/fr_FR.lang",
+    "sha256": "98cae58e2ea5a7ebdb5e308bcb66f8bc99f1c0978b3fb9a797003eb50ea7f4d7",
+    "source": "official",
+    "missing": 244
+  },
+  "pt_BR": {
+    "locale": "pt_BR",
+    "origin": "https://github.com/Mojang/bedrock-samples/tree/8f675ac1018d3c170a8cc1027421275c7867ad2b/resource_pack/texts/pt_BR.lang",
+    "sha256": "6ffa7513eb05b129c28ce0da3174bd5f3ca7c4acd0d845ab135009d79791bb5c",
+    "source": "official",
+    "missing": 244
+  },
+  "ko_KR": {
+    "locale": "ko_KR",
+    "origin": "https://github.com/Mojang/bedrock-samples/tree/8f675ac1018d3c170a8cc1027421275c7867ad2b/resource_pack/texts/ko_KR.lang",
+    "sha256": "d82d5ea587790f13325ceddc2fdbbf4c4d53a6dea553c10b289d4858125493ce",
+    "source": "official",
+    "missing": 244
+  }
+}

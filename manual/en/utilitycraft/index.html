@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en" data-locale="en_US">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UtilityCraft · BTB Manual</title>
+<meta name="description" content="Make quests for UtilityCraft machines: check energy, liquids and gases, check multiblock machines, and show machine recipes.">
+<meta property="og:title" content="UtilityCraft · BTB Manual">
+<meta property="og:description" content="Make quests for UtilityCraft machines: check energy, liquids and gases, check multiblock machines, and show machine recipes.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://beatthebedrock.com/manual/en/utilitycraft/">
+<link rel="canonical" href="https://beatthebedrock.com/manual/en/utilitycraft/">
+<link rel="alternate" hreflang="zh-CN" href="https://beatthebedrock.com/manual/zh/utilitycraft/">
+<link rel="alternate" hreflang="en" href="https://beatthebedrock.com/manual/en/utilitycraft/">
+<link rel="icon" href="/favicon.svg">
+<script>try{var t=JSON.parse(localStorage.getItem("btb.editorTheme")||"{}").theme}catch(e){}document.documentElement.dataset.theme=t==="light"||t==="dark"?t:matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"</script>
+<link rel="stylesheet" href="/assets/manual-Bfknm-ud.css">
+<script type="module" src="/assets/manual-DsBzW2An.js"></script>
+</head>
+<body data-page="utilitycraft" data-base="/">
+<a class="skip" href="#content">Skip to content</a>
+<header><a class="brand" href="../"><img src="/favicon.svg" width="22" height="22" alt="">BTB Manual</a>
+<div class="search" role="search" hidden><input type="search" aria-label="Search the manual" placeholder="Search the manual" autocomplete="off"><div class="results" role="region" aria-label="Search results" hidden></div></div>
+<nav class="languages"><a href="../../zh/utilitycraft/" lang="zh-CN">中文</a><a href="../../en/utilitycraft/" lang="en" aria-current="true">English</a></nav>
+<a class="editor" href="/">Open the editor</a></header>
+<div class="page">
+<nav class="contents" aria-label="Contents"><p>Getting started</p><ul><li><a href="../first-book/">Make your first quest book</a></li><li><a href="../install/">Put it in the game</a></li><li><a href="../phone/">Edit on a phone</a></li></ul><p>Quests</p><ul><li><a href="../quest-map/">The quest map and chapters</a></li><li><a href="../unlocking/">Prerequisites and unlocking</a></li><li><a href="../conditions/">Conditions</a></li><li><a href="../condition-options/">More options for conditions</a></li><li><a href="../rewards/">Rewards</a></li><li><a href="../details/">Quest details</a></li></ul><p>Looks</p><ul><li><a href="../skins/">Skins and layout</a></li><li><a href="../backgrounds-and-sounds/">Backgrounds, sounds and toasts</a></li><li><a href="../book-item/">Quest Book item and pack icon</a></li></ul><p>Add-ons</p><ul><li><a href="../addons/">Importing add-ons</a></li><li><a href="../utilitycraft/" aria-current="page">UtilityCraft</a></li></ul><p>More features</p><ul><li><a href="../bounties/">Bounty boards</a></li><li><a href="../guides/">Guides</a></li><li><a href="../ingame-editing/">Editing in the game</a></li></ul><p>Publish and maintain</p><ul><li><a href="../backups/">Backups and updates</a></li><li><a href="../translations/">Languages and translation</a></li><li><a href="../community/">Community</a></li><li><a href="../commands/">Admin commands</a></li><li><a href="../faq/">Questions and problems</a></li></ul></nav>
+<main id="content"><p class="untranslated" hidden></p>
+<details class="contents-small"><summary>Contents</summary><p>Getting started</p><ul><li><a href="../first-book/">Make your first quest book</a></li><li><a href="../install/">Put it in the game</a></li><li><a href="../phone/">Edit on a phone</a></li></ul><p>Quests</p><ul><li><a href="../quest-map/">The quest map and chapters</a></li><li><a href="../unlocking/">Prerequisites and unlocking</a></li><li><a href="../conditions/">Conditions</a></li><li><a href="../condition-options/">More options for conditions</a></li><li><a href="../rewards/">Rewards</a></li><li><a href="../details/">Quest details</a></li></ul><p>Looks</p><ul><li><a href="../skins/">Skins and layout</a></li><li><a href="../backgrounds-and-sounds/">Backgrounds, sounds and toasts</a></li><li><a href="../book-item/">Quest Book item and pack icon</a></li></ul><p>Add-ons</p><ul><li><a href="../addons/">Importing add-ons</a></li><li><a href="../utilitycraft/" aria-current="page">UtilityCraft</a></li></ul><p>More features</p><ul><li><a href="../bounties/">Bounty boards</a></li><li><a href="../guides/">Guides</a></li><li><a href="../ingame-editing/">Editing in the game</a></li></ul><p>Publish and maintain</p><ul><li><a href="../backups/">Backups and updates</a></li><li><a href="../translations/">Languages and translation</a></li><li><a href="../community/">Community</a></li><li><a href="../commands/">Admin commands</a></li><li><a href="../faq/">Questions and problems</a></li></ul></details>
+<article><h1>UtilityCraft</h1>
+<p>Make quests for UtilityCraft machines: check energy, liquids and gases, check multiblock machines, and show machine recipes.</p>
+<p><a href="../addons/#import">Import</a> UtilityCraft first. Two conditions made for it then appear in the menu. Without the import you do not see them.</p>
+<p>Both only check and never use anything up. Reaching the goal once is enough, and machines of other players count too.</p>
+<h2 id="nearby-machine-storage">Nearby machine storage</h2>
+<p>Done when one machine near the player holds enough. Examples: &quot;Charge a battery to 1M DE&quot;, &quot;Store 32 buckets of diesel&quot;.</p>
+<p><img src="../../images/en_US/storage.png" alt="Nearby machine storage" width="482" height="1416" loading="lazy" class="phone"></p>
+<ol>
+<li>Choose <strong>Energy</strong>, <strong>Liquid</strong> or <strong>Gas</strong>.</li>
+<li>Choose the liquid or gas by name, or allow any of them.</li>
+<li>Choose which machines count, or use <strong>Specific block</strong> for one kind of block.</li>
+<li>Enter the amount. Energy is in DE, and you can write <code>64K</code> or <code>1.5M</code>. Liquids and gases are in buckets. 1 bucket is 1000 mB.</li>
+</ol>
+<p>Keep in mind:</p>
+<ul>
+<li>Only one machine is checked at a time. Several are not added together.</li>
+<li>Stay within what the machine can hold, or the quest can never be done. A Crusher holds 64K DE and a Basic tank holds 8 buckets.</li>
+<li>The Creative Battery counts as a generator, not a battery.</li>
+<li>The range is 2 to 16 blocks, 8 at first.</li>
+</ul>
+<h2 id="start-a-multiblock-machine">Start a multiblock machine</h2>
+<p>Done when a multiblock machine nearby is <strong>running</strong>. One that is built but not started does not count. UtilityCraft itself checks the size and the parts inside, so you do not have to draw them.</p>
+<ul>
+<li><strong>Any multiblock machine</strong>: any kind will do.</li>
+<li><strong>Chosen controller</strong>: choose one controller, or the Primitive Forge.</li>
+</ul>
+<p>Most controllers are in its add-on Heavy Machinery. To use them, import that pack too with <strong>Append add-ons</strong>.</p>
+<blockquote>
+<p>To show players how to build it, add a <a href="../details/#block-pictures">block picture</a> to the quest details.</p>
+</blockquote>
+<h2 id="show-machine-recipes">Show machine recipes</h2>
+<p>Machine recipes are written in code, so they are not in the recipe list. Fill them in yourself:</p>
+<ol>
+<li>In the recipe window, press <strong>New station</strong> and then <strong>Read from an add-on</strong>.</li>
+<li>Search for the machine and choose it. The slots, energy bar and arrow are placed for you. Check them and save.</li>
+<li>Back in the recipe window, choose this station and press the slots to add the ingredients and the result.</li>
+</ol>
+<p>Do this once and all quests can use it. Things made in a crafting table or furnace do not need it. Use <strong>Choose from vanilla or addons</strong> for those.</p>
+<h2 id="when-the-condition-does-not-complete">When the condition does not complete</h2>
+<ul>
+<li>It is checked every 3 seconds. Wait a moment next to the machine.</li>
+<li>Make sure you stand within the range. For large machines, it is measured from the controller.</li>
+<li>Check that UtilityCraft is installed in the world and not too old. Gases need a version that has them.</li>
+<li>If it stopped working after an update of UtilityCraft, its internal names may have changed. Please tell us on <a href="https://discord.gg/dN8xkz7Quu" target="_blank" rel="noopener">Discord</a>.</li>
+</ul>
+</article>
+<nav class="steps"><a rel="prev" href="../addons/"><small>Previous</small>Importing add-ons</a><a rel="next" href="../bounties/"><small>Next</small>Bounty boards</a></nav>
+<p class="feedback">Is something wrong or unclear here? <a href="https://github.com/zanesu154-rgb/FTB-Bedrock-Inspired/issues/new?title=BTB%20Manual%3A%20UtilityCraft" target="_blank" rel="noopener">Report on GitHub</a> · <a href="https://discord.gg/dN8xkz7Quu" target="_blank" rel="noopener">Ask on Discord</a></p></main>
+<aside><p>On this page</p><ul><li><a href="#nearby-machine-storage">Nearby machine storage</a></li><li><a href="#start-a-multiblock-machine">Start a multiblock machine</a></li><li><a href="#show-machine-recipes">Show machine recipes</a></li><li><a href="#when-the-condition-does-not-complete">When the condition does not complete</a></li></ul></aside>
+</div>
+</body>
+</html>

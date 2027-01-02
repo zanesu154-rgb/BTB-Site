@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en" data-locale="en_US">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rewards · BTB Manual</title>
+<meta name="description" content="What you can give, how random and choice rewards work and how players claim them.">
+<meta property="og:title" content="Rewards · BTB Manual">
+<meta property="og:description" content="What you can give, how random and choice rewards work and how players claim them.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://beatthebedrock.com/manual/en/rewards/">
+<link rel="canonical" href="https://beatthebedrock.com/manual/en/rewards/">
+<link rel="alternate" hreflang="zh-CN" href="https://beatthebedrock.com/manual/zh/rewards/">
+<link rel="alternate" hreflang="en" href="https://beatthebedrock.com/manual/en/rewards/">
+<link rel="icon" href="/favicon.svg">
+<script>try{var t=JSON.parse(localStorage.getItem("btb.editorTheme")||"{}").theme}catch(e){}document.documentElement.dataset.theme=t==="light"||t==="dark"?t:matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"</script>
+<link rel="stylesheet" href="/assets/manual-Bfknm-ud.css">
+<script type="module" src="/assets/manual-DsBzW2An.js"></script>
+</head>
+<body data-page="rewards" data-base="/">
+<a class="skip" href="#content">Skip to content</a>
+<header><a class="brand" href="../"><img src="/favicon.svg" width="22" height="22" alt="">BTB Manual</a>
+<div class="search" role="search" hidden><input type="search" aria-label="Search the manual" placeholder="Search the manual" autocomplete="off"><div class="results" role="region" aria-label="Search results" hidden></div></div>
+<nav class="languages"><a href="../../zh/rewards/" lang="zh-CN">中文</a><a href="../../en/rewards/" lang="en" aria-current="true">English</a></nav>
+<a class="editor" href="/">Open the editor</a></header>
+<div class="page">
+<nav class="contents" aria-label="Contents"><p>Getting started</p><ul><li><a href="../first-book/">Make your first quest book</a></li><li><a href="../install/">Put it in the game</a></li><li><a href="../phone/">Edit on a phone</a></li></ul><p>Quests</p><ul><li><a href="../quest-map/">The quest map and chapters</a></li><li><a href="../unlocking/">Prerequisites and unlocking</a></li><li><a href="../conditions/">Conditions</a></li><li><a href="../condition-options/">More options for conditions</a></li><li><a href="../rewards/" aria-current="page">Rewards</a></li><li><a href="../details/">Quest details</a></li></ul><p>Looks</p><ul><li><a href="../skins/">Skins and layout</a></li><li><a href="../backgrounds-and-sounds/">Backgrounds, sounds and toasts</a></li><li><a href="../book-item/">Quest Book item and pack icon</a></li></ul><p>Add-ons</p><ul><li><a href="../addons/">Importing add-ons</a></li><li><a href="../utilitycraft/">UtilityCraft</a></li></ul><p>More features</p><ul><li><a href="../bounties/">Bounty boards</a></li><li><a href="../guides/">Guides</a></li><li><a href="../ingame-editing/">Editing in the game</a></li></ul><p>Publish and maintain</p><ul><li><a href="../backups/">Backups and updates</a></li><li><a href="../translations/">Languages and translation</a></li><li><a href="../community/">Community</a></li><li><a href="../commands/">Admin commands</a></li><li><a href="../faq/">Questions and problems</a></li></ul></nav>
+<main id="content"><p class="untranslated" hidden></p>
+<details class="contents-small"><summary>Contents</summary><p>Getting started</p><ul><li><a href="../first-book/">Make your first quest book</a></li><li><a href="../install/">Put it in the game</a></li><li><a href="../phone/">Edit on a phone</a></li></ul><p>Quests</p><ul><li><a href="../quest-map/">The quest map and chapters</a></li><li><a href="../unlocking/">Prerequisites and unlocking</a></li><li><a href="../conditions/">Conditions</a></li><li><a href="../condition-options/">More options for conditions</a></li><li><a href="../rewards/" aria-current="page">Rewards</a></li><li><a href="../details/">Quest details</a></li></ul><p>Looks</p><ul><li><a href="../skins/">Skins and layout</a></li><li><a href="../backgrounds-and-sounds/">Backgrounds, sounds and toasts</a></li><li><a href="../book-item/">Quest Book item and pack icon</a></li></ul><p>Add-ons</p><ul><li><a href="../addons/">Importing add-ons</a></li><li><a href="../utilitycraft/">UtilityCraft</a></li></ul><p>More features</p><ul><li><a href="../bounties/">Bounty boards</a></li><li><a href="../guides/">Guides</a></li><li><a href="../ingame-editing/">Editing in the game</a></li></ul><p>Publish and maintain</p><ul><li><a href="../backups/">Backups and updates</a></li><li><a href="../translations/">Languages and translation</a></li><li><a href="../community/">Community</a></li><li><a href="../commands/">Admin commands</a></li><li><a href="../faq/">Questions and problems</a></li></ul></details>
+<article><h1>Rewards</h1>
+<p>What you can give, how random and choice rewards work and how players claim them.</p>
+<p>Press the green plus next to <strong>Rewards</strong> to add one. A quest can have up to 12 rewards, or none.</p>
+<h2 id="kinds-of-rewards">Kinds of rewards</h2>
+<table>
+<thead>
+<tr>
+<th>Reward</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Item</td>
+<td>The count can be a range such as <code>2-6</code>, decided when the reward is claimed</td>
+</tr>
+<tr>
+<td>Experience</td>
+<td>Experience points or levels</td>
+</tr>
+<tr>
+<td>Scoreboard</td>
+<td>Adds to the player's score. A negative number takes away. A missing scoreboard is created</td>
+</tr>
+<tr>
+<td>Command</td>
+<td>Runs a command as the player who claims it. <code>@s</code> is that player</td>
+</tr>
+<tr>
+<td>Loot table</td>
+<td>Drops the contents of a loot table at the player's feet, such as <code>chests/simple_dungeon</code></td>
+</tr>
+<tr>
+<td>Random reward</td>
+<td>Gives one of several rewards at random</td>
+</tr>
+<tr>
+<td>Choice reward</td>
+<td>Lets the player pick one of several rewards</td>
+</tr>
+</tbody>
+</table>
+<p>If the inventory is full, the remaining items drop at the player's feet. Nothing is lost.</p>
+<h2 id="random-rewards">Random rewards</h2>
+<p><img src="../../images/en_US/random.png" alt="The settings of a random reward" width="482" height="1752" loading="lazy" class="phone"></p>
+<ul>
+<li>The pool holds up to 8 entries. Each can be an item, experience, a score, a command, a loot table or an item bundle.</li>
+<li>A higher <strong>Weight</strong> is drawn more often. The <strong>Chance</strong> is shown next to it.</li>
+<li>With <strong>Lottery animation</strong>, claiming plays a draw.</li>
+<li><strong>Rarity</strong> only changes the color of the frame and the name, not the odds.</li>
+</ul>
+<h2 id="choice-rewards">Choice rewards</h2>
+<p>Add 2 to 4 options. Players pick one in the quest details and cannot change it afterwards.</p>
+<h2 id="item-bundles">Item bundles</h2>
+<p>To put several items into one random or choice entry, such as a full set of iron armor, change the type of that entry to <strong>Item bundle</strong>. A bundle holds 2 to 8 kinds of items and has a name.</p>
+<h2 id="how-players-claim">How players claim</h2>
+<p>Normally players open the quest and press the icon of the reward. They can also claim everything in the details, or press Claim all at the bottom of the book.</p>
+<ul>
+<li><strong>Auto-claim</strong>: gives the rewards at once when the quest is completed, without opening the book. Players still make their own pick for choice rewards.</li>
+<li><strong>Exclude from Claim all</strong>: the rewards of this quest must be claimed in its details. Good for something players should not miss.</li>
+</ul>
+<h2 id="commands-as-rewards">Commands as rewards</h2>
+<p>A command can have up to 512 characters, and you can leave out the <code>/</code> at the start. <strong>Display text</strong> is required. Players see that text, not the command.</p>
+<pre><code>effect @s strength 60 1
+</code></pre>
+<p>Try it yourself before you export. If you use a template from the community, have a look at what its command rewards do.</p>
+</article>
+<nav class="steps"><a rel="prev" href="../condition-options/"><small>Previous</small>More options for conditions</a><a rel="next" href="../details/"><small>Next</small>Quest details</a></nav>
+<p class="feedback">Is something wrong or unclear here? <a href="https://github.com/zanesu154-rgb/FTB-Bedrock-Inspired/issues/new?title=BTB%20Manual%3A%20Rewards" target="_blank" rel="noopener">Report on GitHub</a> · <a href="https://discord.gg/dN8xkz7Quu" target="_blank" rel="noopener">Ask on Discord</a></p></main>
+<aside><p>On this page</p><ul><li><a href="#kinds-of-rewards">Kinds of rewards</a></li><li><a href="#random-rewards">Random rewards</a></li><li><a href="#choice-rewards">Choice rewards</a></li><li><a href="#item-bundles">Item bundles</a></li><li><a href="#how-players-claim">How players claim</a></li><li><a href="#commands-as-rewards">Commands as rewards</a></li></ul></aside>
+</div>
+</body>
+</html>

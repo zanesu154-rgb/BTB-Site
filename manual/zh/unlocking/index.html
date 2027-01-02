@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-CN" data-locale="zh_CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>依赖和解锁 · BTB 使用手册</title>
+<meta name="description" content="控制玩家什么时候能看到任务、什么时候能做，以及做完以后怎么样。">
+<meta property="og:title" content="依赖和解锁 · BTB 使用手册">
+<meta property="og:description" content="控制玩家什么时候能看到任务、什么时候能做，以及做完以后怎么样。">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://beatthebedrock.com/manual/zh/unlocking/">
+<link rel="canonical" href="https://beatthebedrock.com/manual/zh/unlocking/">
+<link rel="alternate" hreflang="zh-CN" href="https://beatthebedrock.com/manual/zh/unlocking/">
+<link rel="alternate" hreflang="en" href="https://beatthebedrock.com/manual/en/unlocking/">
+<link rel="icon" href="/favicon.svg">
+<script>try{var t=JSON.parse(localStorage.getItem("btb.editorTheme")||"{}").theme}catch(e){}document.documentElement.dataset.theme=t==="light"||t==="dark"?t:matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"</script>
+<link rel="stylesheet" href="/assets/manual-Bfknm-ud.css">
+<script type="module" src="/assets/manual-DsBzW2An.js"></script>
+</head>
+<body data-page="unlocking" data-base="/">
+<a class="skip" href="#content">跳到正文</a>
+<header><a class="brand" href="../"><img src="/favicon.svg" width="22" height="22" alt="">BTB 使用手册</a>
+<div class="search" role="search" hidden><input type="search" aria-label="搜索手册" placeholder="搜索手册" autocomplete="off"><div class="results" role="region" aria-label="搜索结果" hidden></div></div>
+<nav class="languages"><a href="../../zh/unlocking/" lang="zh-CN" aria-current="true">中文</a><a href="../../en/unlocking/" lang="en">English</a></nav>
+<a class="editor" href="/">打开编辑器</a></header>
+<div class="page">
+<nav class="contents" aria-label="目录"><p>入门</p><ul><li><a href="../first-book/">做出第一本任务书</a></li><li><a href="../install/">装进游戏</a></li><li><a href="../phone/">用手机编辑</a></li></ul><p>任务</p><ul><li><a href="../quest-map/">任务图和章节</a></li><li><a href="../unlocking/" aria-current="page">依赖和解锁</a></li><li><a href="../conditions/">条件</a></li><li><a href="../condition-options/">条件的更多选项</a></li><li><a href="../rewards/">奖励</a></li><li><a href="../details/">任务详情</a></li></ul><p>外观</p><ul><li><a href="../skins/">皮肤和版式</a></li><li><a href="../backgrounds-and-sounds/">底图、音效和弹窗</a></li><li><a href="../book-item/">任务书道具和包图标</a></li></ul><p>附属包</p><ul><li><a href="../addons/">导入附属包</a></li><li><a href="../utilitycraft/">UtilityCraft</a></li></ul><p>更多功能</p><ul><li><a href="../bounties/">悬赏榜</a></li><li><a href="../guides/">指南</a></li><li><a href="../ingame-editing/">游戏内编辑</a></li></ul><p>发布和维护</p><ul><li><a href="../backups/">备份和更新</a></li><li><a href="../translations/">多语言和翻译</a></li><li><a href="../community/">社区</a></li><li><a href="../commands/">管理员指令</a></li><li><a href="../faq/">常见问题</a></li></ul></nav>
+<main id="content"><p class="untranslated" hidden></p>
+<details class="contents-small"><summary>目录</summary><p>入门</p><ul><li><a href="../first-book/">做出第一本任务书</a></li><li><a href="../install/">装进游戏</a></li><li><a href="../phone/">用手机编辑</a></li></ul><p>任务</p><ul><li><a href="../quest-map/">任务图和章节</a></li><li><a href="../unlocking/" aria-current="page">依赖和解锁</a></li><li><a href="../conditions/">条件</a></li><li><a href="../condition-options/">条件的更多选项</a></li><li><a href="../rewards/">奖励</a></li><li><a href="../details/">任务详情</a></li></ul><p>外观</p><ul><li><a href="../skins/">皮肤和版式</a></li><li><a href="../backgrounds-and-sounds/">底图、音效和弹窗</a></li><li><a href="../book-item/">任务书道具和包图标</a></li></ul><p>附属包</p><ul><li><a href="../addons/">导入附属包</a></li><li><a href="../utilitycraft/">UtilityCraft</a></li></ul><p>更多功能</p><ul><li><a href="../bounties/">悬赏榜</a></li><li><a href="../guides/">指南</a></li><li><a href="../ingame-editing/">游戏内编辑</a></li></ul><p>发布和维护</p><ul><li><a href="../backups/">备份和更新</a></li><li><a href="../translations/">多语言和翻译</a></li><li><a href="../community/">社区</a></li><li><a href="../commands/">管理员指令</a></li><li><a href="../faq/">常见问题</a></li></ul></details>
+<article><h1>依赖和解锁</h1>
+<p>控制玩家什么时候能看到任务、什么时候能做，以及做完以后怎么样。</p>
+<h2 id="前置任务">前置任务</h2>
+<p>连线左边的任务叫前置任务。默认要全部完成，后面的任务才会解锁。</p>
+<p>选中任务，在右边打开「依赖」，可以改规则：</p>
+<p><img src="../../images/zh_CN/dependencies.png" alt="依赖设置" width="482" height="486" loading="lazy" class="window"></p>
+<ul>
+<li><strong>全部</strong>：所有前置都要完成。</li>
+<li><strong>任一</strong>：完成任意一个就行。</li>
+<li><strong>满足 N 个</strong>：例如 5 个前置里完成 3 个。</li>
+</ul>
+<p>「前置任务」的搜索框可以添加其他页面、其他章节的任务。它们不在同一页，所以画布上没有连线，但规则一样有效。</p>
+<h2 id="提前做完了怎么办">提前做完了怎么办</h2>
+<p><strong>默认情况下，还没解锁的任务也会记录进度，满足条件就直接完成。</strong> 例如玩家早就有了钻石，「收集钻石」就会提前完成，后面的任务也跟着打开。</p>
+<p>不想这样，就改「未解锁时的进度」：</p>
+<table>
+<thead>
+<tr>
+<th>选项</th>
+<th>效果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>直接完成</td>
+<td>默认。锁着也能完成，可以领奖</td>
+</tr>
+<tr>
+<td>先记着，解锁后完成</td>
+<td>进度照记，等解锁时再完成</td>
+</tr>
+<tr>
+<td>解锁后才计</td>
+<td>解锁以前做的都不算</td>
+</tr>
+</tbody>
+</table>
+<p>它可以设在系列、章节或单个任务上，小范围的优先。剧情任务通常选后两种。</p>
+<p>需要提交物品的条件和「手动勾选」，在任何设置下都要解锁后才能做。</p>
+<h2 id="看不看得见">看不看得见</h2>
+<p>「可见性」决定任务解锁以前的样子：</p>
+<ul>
+<li><strong>普通可见</strong>：能看到图标和锁，也能打开详情。</li>
+<li><strong>保密（问号框）</strong>：只显示一个问号框。</li>
+<li><strong>隐藏</strong>：完全看不到，连线也不显示。</li>
+</ul>
+<p>想让任务先露面、晚点再解锁，把它设成保密或隐藏，然后在「依赖」里给每个前置分别勾选「解锁需要」和「显示需要」。</p>
+<p>整页也能设置：页面的「页面可见模式」选「前瞻」，玩家只能看到已完成任务后面的两层。</p>
+<h2 id="只能选一个">只能选一个</h2>
+<p>让玩家在几条路线里选一条：</p>
+<ul>
+<li>右键点任务，选「添加二选一分支」，会加两个互斥的任务。</li>
+<li>或者选中几个已有的任务，右键选「设为只能选一个」。</li>
+</ul>
+<p>玩家先完成哪个，就选定哪个，其他的永久关闭，只通向它们的后续任务也一起关闭。选定后不能反悔。</p>
+<blockquote>
+<p>最好给每条路线的第一个任务只放「手动勾选」，让玩家自己点。如果条件是「收集」，玩家背包里碰巧有那个物品，就会在不知情时选定。</p>
+</blockquote>
+<h2 id="可选和可重复">可选和可重复</h2>
+<ul>
+<li><strong>可选任务</strong>：不做也不影响章节完成，适合支线。</li>
+<li><strong>可重复</strong>：领完奖励后开始计算「冷却时间」，时间到了可以再做一次。冷却按现实时间计算。它第一次完成后，后面的任务就一直保持解锁。</li>
+</ul>
+<h2 id="章节解锁">章节解锁</h2>
+<p>选中章节，在右边设置「章节解锁」：</p>
+<ul>
+<li><strong>无要求</strong>：一开始就能进。</li>
+<li><strong>上一章</strong>：做完上一章的全部必做任务。可选任务不用做。</li>
+<li><strong>指定任务</strong>：完成你指定的任务。</li>
+</ul>
+<p>打开「未解锁时隐藏章节」，玩家在解锁以前看不到这一章。</p>
+<h2 id="单人和组队">单人和组队</h2>
+<p>系列的「进度模式」默认是「单人」，每个玩家各做各的。</p>
+<p>选「队伍」后，同队的人共用进度，每项奖励全队只发一份。队伍由管理员用指令分配：</p>
+<pre><code>/tzgq:team create &lt;系列 ID&gt; &lt;队伍名称&gt;
+/tzgq:team join &lt;系列 ID&gt; &lt;队伍 ID&gt; &lt;玩家&gt;
+/tzgq:team remove &lt;系列 ID&gt; none &lt;玩家&gt;
+</code></pre>
+<p>创建后，游戏会回复队伍 ID，例如 <code>team_1</code>。系列 ID 在「高级」模式下，选中系列后打开「技术」就能看到。</p>
+<blockquote>
+<p>导出以后不要再换单人和组队，已有世界的进度会读不出来。</p>
+</blockquote>
+</article>
+<nav class="steps"><a rel="prev" href="../quest-map/"><small>上一篇</small>任务图和章节</a><a rel="next" href="../conditions/"><small>下一篇</small>条件</a></nav>
+<p class="feedback">这一篇有问题或没讲清楚？ <a href="https://github.com/zanesu154-rgb/FTB-Bedrock-Inspired/issues/new?title=BTB%20%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C%3A%20%E4%BE%9D%E8%B5%96%E5%92%8C%E8%A7%A3%E9%94%81" target="_blank" rel="noopener">在 GitHub 反馈</a> · <a href="https://discord.gg/dN8xkz7Quu" target="_blank" rel="noopener">到 Discord 提问</a></p></main>
+<aside><p>本页内容</p><ul><li><a href="#%E5%89%8D%E7%BD%AE%E4%BB%BB%E5%8A%A1">前置任务</a></li><li><a href="#%E6%8F%90%E5%89%8D%E5%81%9A%E5%AE%8C%E4%BA%86%E6%80%8E%E4%B9%88%E5%8A%9E">提前做完了怎么办</a></li><li><a href="#%E7%9C%8B%E4%B8%8D%E7%9C%8B%E5%BE%97%E8%A7%81">看不看得见</a></li><li><a href="#%E5%8F%AA%E8%83%BD%E9%80%89%E4%B8%80%E4%B8%AA">只能选一个</a></li><li><a href="#%E5%8F%AF%E9%80%89%E5%92%8C%E5%8F%AF%E9%87%8D%E5%A4%8D">可选和可重复</a></li><li><a href="#%E7%AB%A0%E8%8A%82%E8%A7%A3%E9%94%81">章节解锁</a></li><li><a href="#%E5%8D%95%E4%BA%BA%E5%92%8C%E7%BB%84%E9%98%9F">单人和组队</a></li></ul></aside>
+</div>
+</body>
+</html>

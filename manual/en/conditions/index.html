@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en" data-locale="en_US">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conditions · BTB Manual</title>
+<meta name="description" content="What each condition does, when it is met and what to watch out for.">
+<meta property="og:title" content="Conditions · BTB Manual">
+<meta property="og:description" content="What each condition does, when it is met and what to watch out for.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://beatthebedrock.com/manual/en/conditions/">
+<link rel="canonical" href="https://beatthebedrock.com/manual/en/conditions/">
+<link rel="alternate" hreflang="zh-CN" href="https://beatthebedrock.com/manual/zh/conditions/">
+<link rel="alternate" hreflang="en" href="https://beatthebedrock.com/manual/en/conditions/">
+<link rel="icon" href="/favicon.svg">
+<script>try{var t=JSON.parse(localStorage.getItem("btb.editorTheme")||"{}").theme}catch(e){}document.documentElement.dataset.theme=t==="light"||t==="dark"?t:matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"</script>
+<link rel="stylesheet" href="/assets/manual-Bfknm-ud.css">
+<script type="module" src="/assets/manual-DsBzW2An.js"></script>
+</head>
+<body data-page="conditions" data-base="/">
+<a class="skip" href="#content">Skip to content</a>
+<header><a class="brand" href="../"><img src="/favicon.svg" width="22" height="22" alt="">BTB Manual</a>
+<div class="search" role="search" hidden><input type="search" aria-label="Search the manual" placeholder="Search the manual" autocomplete="off"><div class="results" role="region" aria-label="Search results" hidden></div></div>
+<nav class="languages"><a href="../../zh/conditions/" lang="zh-CN">中文</a><a href="../../en/conditions/" lang="en" aria-current="true">English</a></nav>
+<a class="editor" href="/">Open the editor</a></header>
+<div class="page">
+<nav class="contents" aria-label="Contents"><p>Getting started</p><ul><li><a href="../first-book/">Make your first quest book</a></li><li><a href="../install/">Put it in the game</a></li><li><a href="../phone/">Edit on a phone</a></li></ul><p>Quests</p><ul><li><a href="../quest-map/">The quest map and chapters</a></li><li><a href="../unlocking/">Prerequisites and unlocking</a></li><li><a href="../conditions/" aria-current="page">Conditions</a></li><li><a href="../condition-options/">More options for conditions</a></li><li><a href="../rewards/">Rewards</a></li><li><a href="../details/">Quest details</a></li></ul><p>Looks</p><ul><li><a href="../skins/">Skins and layout</a></li><li><a href="../backgrounds-and-sounds/">Backgrounds, sounds and toasts</a></li><li><a href="../book-item/">Quest Book item and pack icon</a></li></ul><p>Add-ons</p><ul><li><a href="../addons/">Importing add-ons</a></li><li><a href="../utilitycraft/">UtilityCraft</a></li></ul><p>More features</p><ul><li><a href="../bounties/">Bounty boards</a></li><li><a href="../guides/">Guides</a></li><li><a href="../ingame-editing/">Editing in the game</a></li></ul><p>Publish and maintain</p><ul><li><a href="../backups/">Backups and updates</a></li><li><a href="../translations/">Languages and translation</a></li><li><a href="../community/">Community</a></li><li><a href="../commands/">Admin commands</a></li><li><a href="../faq/">Questions and problems</a></li></ul></nav>
+<main id="content"><p class="untranslated" hidden></p>
+<details class="contents-small"><summary>Contents</summary><p>Getting started</p><ul><li><a href="../first-book/">Make your first quest book</a></li><li><a href="../install/">Put it in the game</a></li><li><a href="../phone/">Edit on a phone</a></li></ul><p>Quests</p><ul><li><a href="../quest-map/">The quest map and chapters</a></li><li><a href="../unlocking/">Prerequisites and unlocking</a></li><li><a href="../conditions/" aria-current="page">Conditions</a></li><li><a href="../condition-options/">More options for conditions</a></li><li><a href="../rewards/">Rewards</a></li><li><a href="../details/">Quest details</a></li></ul><p>Looks</p><ul><li><a href="../skins/">Skins and layout</a></li><li><a href="../backgrounds-and-sounds/">Backgrounds, sounds and toasts</a></li><li><a href="../book-item/">Quest Book item and pack icon</a></li></ul><p>Add-ons</p><ul><li><a href="../addons/">Importing add-ons</a></li><li><a href="../utilitycraft/">UtilityCraft</a></li></ul><p>More features</p><ul><li><a href="../bounties/">Bounty boards</a></li><li><a href="../guides/">Guides</a></li><li><a href="../ingame-editing/">Editing in the game</a></li></ul><p>Publish and maintain</p><ul><li><a href="../backups/">Backups and updates</a></li><li><a href="../translations/">Languages and translation</a></li><li><a href="../community/">Community</a></li><li><a href="../commands/">Admin commands</a></li><li><a href="../faq/">Questions and problems</a></li></ul></details>
+<article><h1>Conditions</h1>
+<p>What each condition does, when it is met and what to watch out for.</p>
+<p>Press the green plus next to <strong>Conditions</strong> to add one. A quest can have up to 12 conditions, and players must meet all of them. To accept any of several targets, or to limit the place or the time, see <a href="../condition-options/">More options for conditions</a>.</p>
+<h2 id="items">Items</h2>
+<table>
+<thead>
+<tr>
+<th>Condition</th>
+<th>When it is met</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Collect</td>
+<td>The player carries enough of the item. By default nothing is taken</td>
+</tr>
+<tr>
+<td>Enchanted item</td>
+<td>The player has an item with the enchantments you choose, in the inventory, worn or in the off hand</td>
+</tr>
+<tr>
+<td>Use item</td>
+<td>The item was used often enough, such as eating food or throwing an ender pearl</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>With <strong>Consume</strong> turned on, <strong>Collect</strong> asks players to hand the items in from the quest details, and they are taken.</li>
+<li><strong>Enchanted item</strong> can ask for a level, or accept any weapon, armor or tool. If you choose no enchantment, any enchantment counts.</li>
+<li>Swords, pickaxes and the like do nothing when used in the air, so <strong>Use item</strong> does not count them. If players should dig with a certain tool, use <strong>Break block</strong> and limit the held item.</li>
+</ul>
+<h2 id="mobs">Mobs</h2>
+<table>
+<thead>
+<tr>
+<th>Condition</th>
+<th>When it is met</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Defeat</td>
+<td>The player killed enough of them in person</td>
+</tr>
+<tr>
+<td>Tame animals</td>
+<td>Enough animals were tamed. Each animal counts once</td>
+</tr>
+<tr>
+<td>Breed animals</td>
+<td>Animals were bred often enough</td>
+</tr>
+<tr>
+<td>Interact with entity</td>
+<td>The player used an entity often enough, such as trading with a villager</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>For <strong>Defeat</strong>, set <strong>Match by</strong> to <strong>Entity family</strong> to count a whole group. The family <code>monster</code> has all monsters. Kills by pets and traps do not count.</li>
+<li>Villagers breed by themselves. Nobody can be credited, so it does not count.</li>
+</ul>
+<h2 id="blocks">Blocks</h2>
+<table>
+<thead>
+<tr>
+<th>Condition</th>
+<th>When it is met</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Break block</td>
+<td>The player broke enough of the block</td>
+</tr>
+<tr>
+<td>Place block</td>
+<td>The player placed enough of the block</td>
+</tr>
+<tr>
+<td>Nearby blocks</td>
+<td>There are enough of the blocks within 2 to 8 blocks of the player</td>
+</tr>
+<tr>
+<td>Build a structure</td>
+<td>The structure in the block picture was built, in any of the four directions</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Nearby blocks</strong> can tell that a player reached a place, for example one with a spawner. Blocks that players place count too, so choose one that is hard to get in survival.</li>
+<li><strong>Build a structure</strong> allows up to 9×9×9 and can import an <code>.mcstructure</code> file. Only the kinds of blocks are compared, not the way they face, and empty places are not checked. Structures built by others or built earlier count.</li>
+</ul>
+<h2 id="places">Places</h2>
+<table>
+<thead>
+<tr>
+<th>Condition</th>
+<th>When it is met</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Reach dimension</td>
+<td>The player enters the Overworld, the Nether, the End or a dimension of an add-on</td>
+</tr>
+<tr>
+<td>Reach biome</td>
+<td>The player walks into the biome</td>
+</tr>
+<tr>
+<td>Reach height</td>
+<td>The player is above or below a Y coordinate</td>
+</tr>
+<tr>
+<td>Reach area</td>
+<td>The player walks into the box between two coordinates</td>
+</tr>
+<tr>
+<td>Enter structure</td>
+<td>The player comes close to a custom structure of an add-on</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Enter structure</strong> works only with structures that an add-on scatters at random. Import the add-on to choose one. Vanilla structures such as villages and strongholds are not available. Use <strong>Nearby blocks</strong> instead, or a mob that lives only there.</p>
+<h2 id="others">Others</h2>
+<table>
+<thead>
+<tr>
+<th>Condition</th>
+<th>When it is met</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Manual check</td>
+<td>The player presses it in the quest details. Good for explanations and story</td>
+</tr>
+<tr>
+<td>Has tag</td>
+<td>The player has the tag, given with <code>/tag</code></td>
+</tr>
+<tr>
+<td>Scoreboard</td>
+<td>The player's score is high enough</td>
+</tr>
+<tr>
+<td>Script event</td>
+<td>Another add-on or a command block sent a signal</td>
+</tr>
+</tbody>
+</table>
+<p>Command blocks, NPCs and other add-ons can work with your book through the last three. For example, give <strong>Script event</strong> the event ID <code>my:boss_done</code>, then send the signal as the player nearest to a command block:</p>
+<pre><code>/execute as @p run scriptevent tzgq:signal my:boss_done
+</code></pre>
+<p>Authors of add-ons find the details in the <a href="https://github.com/zanesu154-rgb/FTB-Bedrock-Inspired/blob/main/docs/integration.md" target="_blank" rel="noopener">integration guide</a>.</p>
+<h2 id="conditions-for-utilitycraft">Conditions for UtilityCraft</h2>
+<p>After you import UtilityCraft or one of its add-ons, the menu has two more conditions:</p>
+<ul>
+<li><strong>Nearby machine storage</strong>: a machine or tank nearby holds enough energy, liquid or gas.</li>
+<li><strong>Start a multiblock machine</strong>: a multiblock machine nearby is active.</li>
+</ul>
+</article>
+<nav class="steps"><a rel="prev" href="../unlocking/"><small>Previous</small>Prerequisites and unlocking</a><a rel="next" href="../condition-options/"><small>Next</small>More options for conditions</a></nav>
+<p class="feedback">Is something wrong or unclear here? <a href="https://github.com/zanesu154-rgb/FTB-Bedrock-Inspired/issues/new?title=BTB%20Manual%3A%20Conditions" target="_blank" rel="noopener">Report on GitHub</a> · <a href="https://discord.gg/dN8xkz7Quu" target="_blank" rel="noopener">Ask on Discord</a></p></main>
+<aside><p>On this page</p><ul><li><a href="#items">Items</a></li><li><a href="#mobs">Mobs</a></li><li><a href="#blocks">Blocks</a></li><li><a href="#places">Places</a></li><li><a href="#others">Others</a></li><li><a href="#conditions-for-utilitycraft">Conditions for UtilityCraft</a></li></ul></aside>
+</div>
+</body>
+</html>
